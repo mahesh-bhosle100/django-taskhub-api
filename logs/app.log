@@ -1,0 +1,580 @@
+INFO 2026-02-17 16:47:12,191 django.utils.autoreload Watching for file changes with StatReloader
+WARNING 2026-02-17 16:47:59,756 django.request Not Found: /api/account/token/
+WARNING 2026-02-17 16:47:59,758 django.server "POST /api/account/token/ HTTP/1.1" 404 6152
+WARNING 2026-02-17 16:48:03,895 django.request Not Found: /api/account/token/
+WARNING 2026-02-17 16:48:03,897 django.server "POST /api/account/token/ HTTP/1.1" 404 6152
+INFO 2026-02-17 17:08:59,635 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\myproject\settings.py changed, reloading.
+INFO 2026-02-17 17:09:00,551 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 17:09:17,878 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\account\api_views.py changed, reloading.
+INFO 2026-02-17 17:09:18,669 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 17:09:28,550 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\todo\api_views.py changed, reloading.
+INFO 2026-02-17 17:09:29,422 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 17:10:46,622 django.utils.autoreload Watching for file changes with StatReloader
+WARNING 2026-02-17 17:10:58,668 django.request Not Found: /api/account/login/
+WARNING 2026-02-17 17:10:58,669 django.server "POST /api/account/login/ HTTP/1.1" 404 6152
+WARNING 2026-02-17 17:11:13,616 django.request Unauthorized: /api/account/register/
+WARNING 2026-02-17 17:11:13,618 django.server "POST /api/account/register/ HTTP/1.1" 401 172
+WARNING 2026-02-17 17:11:38,062 django.request Bad Request: /api/account/register/
+WARNING 2026-02-17 17:11:38,064 django.server "POST /api/account/register/ HTTP/1.1" 400 58
+INFO 2026-02-17 17:12:00,895 django.server "POST /api/account/register/ HTTP/1.1" 201 538
+WARNING 2026-02-17 17:12:55,580 django.request Not Found: /api/account/login/
+WARNING 2026-02-17 17:12:55,582 django.server "POST /api/account/login/ HTTP/1.1" 404 6152
+WARNING 2026-02-17 17:13:11,607 django.request Not Found: /api/account/login/
+WARNING 2026-02-17 17:13:11,609 django.server "GET /api/account/login/ HTTP/1.1" 404 6151
+WARNING 2026-02-17 17:15:21,645 django.request Not Found: /api/account/token/
+WARNING 2026-02-17 17:15:21,646 django.server "POST /api/account/token/ HTTP/1.1" 404 6152
+INFO 2026-02-17 17:16:13,670 django.server "POST /api/token/ HTTP/1.1" 200 489
+WARNING 2026-02-17 17:17:14,392 django.request Forbidden: /api/categories/
+WARNING 2026-02-17 17:17:14,394 django.server "POST /api/categories/ HTTP/1.1" 403 63
+WARNING 2026-02-17 17:17:59,674 django.request Forbidden: /api/tags/
+WARNING 2026-02-17 17:17:59,675 django.server "POST /api/tags/ HTTP/1.1" 403 63
+WARNING 2026-02-17 17:18:05,030 django.request Forbidden: /api/tags/
+WARNING 2026-02-17 17:18:05,031 django.server "POST /api/tags/ HTTP/1.1" 403 63
+INFO 2026-02-17 17:18:21,522 django.utils.autoreload Watching for file changes with StatReloader
+WARNING 2026-02-17 17:18:27,015 django.request Forbidden: /api/tags/
+WARNING 2026-02-17 17:18:27,017 django.server "POST /api/tags/ HTTP/1.1" 403 63
+WARNING 2026-02-17 17:18:55,475 django.request Bad Request: /api/tasks/
+WARNING 2026-02-17 17:18:55,478 django.server "POST /api/tasks/ HTTP/1.1" 400 105
+WARNING 2026-02-17 17:19:50,631 django.request Bad Request: /api/account/password/forgot/
+WARNING 2026-02-17 17:19:50,632 django.server "POST /api/account/password/forgot/ HTTP/1.1" 400 37
+INFO 2026-02-17 17:20:21,083 django.server "POST /api/account/password/forgot/ HTTP/1.1" 200 61
+INFO 2026-02-17 17:23:00,414 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 17473
+INFO 2026-02-17 17:23:00,471 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 17:23:09,644 django.server "GET /admin/users/customuser/1/change/ HTTP/1.1" 200 27212
+INFO 2026-02-17 17:23:09,699 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 17:23:17,598 django.server "GET /admin/users/customuser/1/history/ HTTP/1.1" 200 8346
+INFO 2026-02-17 17:23:23,472 django.server "GET /admin/users/customuser/1/change/ HTTP/1.1" 200 27212
+INFO 2026-02-17 17:23:28,021 django.server "GET /admin/users/customuser/1/password/ HTTP/1.1" 200 10850
+INFO 2026-02-17 17:23:28,200 django.server "GET /static/admin/css/unusable_password_field.css HTTP/1.1" 200 663
+INFO 2026-02-17 17:23:41,464 django.server "POST /admin/users/customuser/1/password/ HTTP/1.1" 302 0
+INFO 2026-02-17 17:23:41,593 django.server "GET /admin/users/customuser/1/change/ HTTP/1.1" 200 27348
+INFO 2026-02-17 17:23:41,657 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 17:23:41,690 django.server "GET /static/admin/img/icon-yes-dark.svg HTTP/1.1" 200 558
+INFO 2026-02-17 17:24:54,913 django.utils.autoreload Watching for file changes with StatReloader
+WARNING 2026-02-17 17:25:26,282 django.request Unauthorized: /api/account/password/forgot/
+WARNING 2026-02-17 17:25:26,284 django.server "POST /api/account/password/forgot/ HTTP/1.1" 401 172
+INFO 2026-02-17 17:26:32,316 django.server "POST /api/token/ HTTP/1.1" 200 489
+INFO 2026-02-17 17:27:28,434 django.server "POST /api/account/password/forgot/ HTTP/1.1" 200 61
+INFO 2026-02-17 17:29:52,580 django.server "POST /api/account/password/reset/confirm/ HTTP/1.1" 200 40
+INFO 2026-02-17 17:30:30,002 django.server "POST /api/token/ HTTP/1.1" 200 489
+WARNING 2026-02-17 17:32:53,803 django.request Bad Request: /api/tasks/
+WARNING 2026-02-17 17:32:53,804 django.server "POST /api/tasks/ HTTP/1.1" 400 105
+INFO 2026-02-17 19:46:25,164 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\account\views.py changed, reloading.
+INFO 2026-02-17 19:46:25,958 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 19:46:28,451 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\account\views.py changed, reloading.
+INFO 2026-02-17 19:46:29,098 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 19:46:32,444 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\account\views.py changed, reloading.
+INFO 2026-02-17 19:46:33,431 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 19:46:45,557 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\account\forms.py changed, reloading.
+INFO 2026-02-17 19:46:46,210 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 19:46:49,399 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\account\forms.py changed, reloading.
+INFO 2026-02-17 19:46:50,155 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 19:47:43,394 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\myproject\settings.py changed, reloading.
+INFO 2026-02-17 19:47:44,095 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 19:47:46,262 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\myproject\settings.py changed, reloading.
+INFO 2026-02-17 19:47:46,903 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 19:49:21,451 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\myproject\urls.py changed, reloading.
+INFO 2026-02-17 19:49:22,218 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 19:50:33,669 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\manage.py changed, reloading.
+INFO 2026-02-17 19:50:34,325 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 19:50:42,937 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\manage.py changed, reloading.
+INFO 2026-02-17 19:50:43,690 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 19:50:51,138 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\manage.py changed, reloading.
+INFO 2026-02-17 19:50:51,909 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 19:50:58,332 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\manage.py changed, reloading.
+INFO 2026-02-17 19:50:59,054 django.utils.autoreload Watching for file changes with StatReloader
+WARNING 2026-02-17 20:05:31,323 django.request Unauthorized: /api/account/register/
+WARNING 2026-02-17 20:05:31,325 django.server "POST //api/account/register/ HTTP/1.1" 401 172
+INFO 2026-02-17 20:09:19,909 django.server "GET /admin/ HTTP/1.1" 200 9065
+INFO 2026-02-17 20:09:23,943 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 17473
+INFO 2026-02-17 20:09:23,990 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:09:47,560 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 10885
+INFO 2026-02-17 20:09:47,700 django.server "GET /static/admin/js/cancel.js HTTP/1.1" 200 884
+INFO 2026-02-17 20:09:49,788 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 17473
+INFO 2026-02-17 20:09:49,823 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:09:56,693 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9777
+INFO 2026-02-17 20:09:58,333 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 20:09:58,398 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 16989
+INFO 2026-02-17 20:09:58,439 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:10:08,349 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 10543
+INFO 2026-02-17 20:10:09,770 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 20:10:09,826 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 14551
+INFO 2026-02-17 20:10:09,861 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:10:11,723 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 14416
+INFO 2026-02-17 20:10:11,767 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:10:13,716 django.server "GET /admin/todo/task/ HTTP/1.1" 200 11782
+INFO 2026-02-17 20:10:13,758 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:10:15,430 django.server "GET /admin/todo/tag/ HTTP/1.1" 200 11370
+INFO 2026-02-17 20:10:15,479 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:10:19,051 django.server "POST /admin/todo/tag/ HTTP/1.1" 302 0
+INFO 2026-02-17 20:10:19,103 django.server "GET /admin/todo/tag/ HTTP/1.1" 200 11495
+INFO 2026-02-17 20:10:19,136 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:10:19,155 django.server "GET /static/admin/img/icon-alert-dark.svg HTTP/1.1" 200 684
+INFO 2026-02-17 20:10:21,931 django.server "POST /admin/todo/tag/ HTTP/1.1" 302 0
+INFO 2026-02-17 20:10:21,979 django.server "GET /admin/todo/tag/ HTTP/1.1" 200 11563
+INFO 2026-02-17 20:10:22,022 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:10:31,859 django.server "GET /admin/todo/tag/1/change/ HTTP/1.1" 200 10460
+INFO 2026-02-17 20:10:31,901 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:10:34,436 django.server "GET /admin/todo/category/ HTTP/1.1" 200 11430
+INFO 2026-02-17 20:10:34,479 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:10:36,335 django.server "GET /admin/auth/group/ HTTP/1.1" 200 10165
+INFO 2026-02-17 20:10:36,374 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:10:38,014 django.server "GET /admin/ HTTP/1.1" 200 10585
+INFO 2026-02-17 20:10:38,055 django.server "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 200 689
+WARNING 2026-02-17 20:15:17,625 django.request Unauthorized: /api/account/register/
+WARNING 2026-02-17 20:15:17,626 django.server "POST //api/account/register/ HTTP/1.1" 401 172
+WARNING 2026-02-17 20:19:21,781 django.request Unauthorized: /api/account/register/
+WARNING 2026-02-17 20:19:21,783 django.server "POST /api/account/register/ HTTP/1.1" 401 172
+INFO 2026-02-17 20:23:08,593 django.server "POST /api/account/register/ HTTP/1.1" 201 538
+INFO 2026-02-17 20:23:33,439 django.server "POST /api/token/ HTTP/1.1" 200 489
+WARNING 2026-02-17 20:24:18,715 django.request Bad Request: /api/tasks/
+WARNING 2026-02-17 20:24:18,717 django.server "POST /api/tasks/ HTTP/1.1" 400 105
+WARNING 2026-02-17 20:26:50,867 django.request Forbidden: /api/categories/
+WARNING 2026-02-17 20:26:50,868 django.server "POST /api/categories/ HTTP/1.1" 403 63
+INFO 2026-02-17 20:27:37,248 django.server "GET /admin/todo/tag/ HTTP/1.1" 200 11370
+INFO 2026-02-17 20:27:37,293 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:27:40,127 django.server "GET /admin/todo/tag/add/ HTTP/1.1" 200 10222
+INFO 2026-02-17 20:27:40,173 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:28:00,054 django.server "POST /admin/todo/tag/add/ HTTP/1.1" 302 0
+INFO 2026-02-17 20:28:00,102 django.server "GET /admin/todo/tag/ HTTP/1.1" 200 11817
+INFO 2026-02-17 20:28:00,149 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:28:02,518 django.server "GET /admin/ HTTP/1.1" 200 10921
+INFO 2026-02-17 20:28:04,023 django.server "GET /admin/todo/category/ HTTP/1.1" 200 11430
+INFO 2026-02-17 20:28:04,060 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:28:14,039 django.server "GET /admin/todo/category/add/ HTTP/1.1" 200 10263
+INFO 2026-02-17 20:28:14,089 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:28:16,822 django.server "POST /admin/todo/category/add/ HTTP/1.1" 302 0
+INFO 2026-02-17 20:28:16,870 django.server "GET /admin/todo/category/ HTTP/1.1" 200 11886
+INFO 2026-02-17 20:28:16,918 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:28:18,855 django.server "GET /admin/ HTTP/1.1" 200 11265
+INFO 2026-02-17 20:28:20,085 django.server "GET /admin/todo/category/ HTTP/1.1" 200 11688
+INFO 2026-02-17 20:28:20,126 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:28:30,515 django.server "POST /admin/todo/category/ HTTP/1.1" 200 9551
+INFO 2026-02-17 20:28:31,885 django.server "POST /admin/todo/category/ HTTP/1.1" 302 0
+INFO 2026-02-17 20:28:31,930 django.server "GET /admin/todo/category/ HTTP/1.1" 200 11560
+INFO 2026-02-17 20:28:31,967 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:28:34,220 django.server "GET /admin/ HTTP/1.1" 200 11573
+INFO 2026-02-17 20:28:38,806 django.server "GET /admin/todo/tag/ HTTP/1.1" 200 11627
+INFO 2026-02-17 20:28:38,849 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:28:44,418 django.server "POST /admin/todo/tag/ HTTP/1.1" 200 9516
+INFO 2026-02-17 20:28:45,452 django.server "POST /admin/todo/tag/ HTTP/1.1" 302 0
+INFO 2026-02-17 20:28:45,500 django.server "GET /admin/todo/tag/ HTTP/1.1" 200 11499
+INFO 2026-02-17 20:28:45,535 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2026-02-17 20:29:02,602 django.request Unauthorized: /api/tasks/
+WARNING 2026-02-17 20:29:02,603 django.server "POST /api/tasks/ HTTP/1.1" 401 172
+INFO 2026-02-17 20:32:04,881 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\myproject\settings.py changed, reloading.
+INFO 2026-02-17 20:32:06,215 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 20:32:14,866 django.server "GET /admin/ HTTP/1.1" 200 11876
+INFO 2026-02-17 20:32:16,278 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15018
+INFO 2026-02-17 20:32:16,329 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:32:21,500 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9543
+INFO 2026-02-17 20:32:22,807 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 20:32:22,864 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 14550
+INFO 2026-02-17 20:32:22,902 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:32:34,676 django.server "POST /api/account/register/ HTTP/1.1" 201 538
+INFO 2026-02-17 20:32:42,331 django.server "POST /api/token/ HTTP/1.1" 200 489
+WARNING 2026-02-17 20:33:02,932 django.request Bad Request: /api/token/
+WARNING 2026-02-17 20:33:02,934 django.server "POST /api/token/ HTTP/1.1" 400 79
+INFO 2026-02-17 20:33:13,194 django.server "POST /api/tasks/ HTTP/1.1" 201 251
+INFO 2026-02-17 20:33:43,999 django.server "POST /api/account/email/verify/request/ HTTP/1.1" 200 38
+WARNING 2026-02-17 20:34:24,027 django.request Unauthorized: /api/tasks/
+WARNING 2026-02-17 20:34:24,029 django.server "POST //api/tasks/?page=2&page_size=10 HTTP/1.1" 401 58
+WARNING 2026-02-17 20:34:42,293 django.request Bad Request: /api/tasks/
+WARNING 2026-02-17 20:34:42,295 django.server "POST //api/tasks/?page=2&page_size=10 HTTP/1.1" 400 37
+WARNING 2026-02-17 20:35:20,850 django.request Not Found: /api/tasks/
+WARNING 2026-02-17 20:35:20,852 django.server "GET //api/tasks/?page=2&page_size=10 HTTP/1.1" 404 26
+WARNING 2026-02-17 20:35:25,640 django.request Not Found: /api/tasks/
+WARNING 2026-02-17 20:35:25,642 django.server "GET //api/tasks/?page=2&page_size=10 HTTP/1.1" 404 26
+WARNING 2026-02-17 20:35:27,445 django.request Not Found: /api/tasks/
+WARNING 2026-02-17 20:35:27,447 django.server "GET //api/tasks/?page=2&page_size=10 HTTP/1.1" 404 26
+WARNING 2026-02-17 20:35:29,392 django.request Not Found: /api/tasks/
+WARNING 2026-02-17 20:35:29,393 django.server "GET //api/tasks/?page=2&page_size=10 HTTP/1.1" 404 26
+WARNING 2026-02-17 20:35:31,119 django.request Not Found: /api/tasks/
+WARNING 2026-02-17 20:35:31,120 django.server "GET //api/tasks/?page=2&page_size=10 HTTP/1.1" 404 26
+INFO 2026-02-17 20:35:39,532 django.server "GET //api/tasks/?page=1&page_size=10 HTTP/1.1" 200 303
+INFO 2026-02-17 20:35:42,749 django.server "GET //api/tasks/?page=1&page_size=10 HTTP/1.1" 200 303
+INFO 2026-02-17 20:35:44,760 django.server "GET //api/tasks/?page=1&page_size=10 HTTP/1.1" 200 303
+INFO 2026-02-17 20:35:46,505 django.server "GET //api/tasks/?page=1&page_size=10 HTTP/1.1" 200 303
+INFO 2026-02-17 20:35:48,159 django.server "GET //api/tasks/?page=1&page_size=10 HTTP/1.1" 200 303
+WARNING 2026-02-17 20:35:49,810 django.request Too Many Requests: /api/tasks/
+WARNING 2026-02-17 20:35:49,812 django.server "GET //api/tasks/?page=1&page_size=10 HTTP/1.1" 429 69
+WARNING 2026-02-17 20:39:46,220 django.request Bad Request: /api/account/register/
+WARNING 2026-02-17 20:39:46,223 django.server "POST /api/account/register/ HTTP/1.1" 400 58
+INFO 2026-02-17 20:39:50,537 django.server "GET /admin/ HTTP/1.1" 200 11829
+INFO 2026-02-17 20:39:52,826 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15018
+INFO 2026-02-17 20:39:52,876 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:39:57,211 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9774
+INFO 2026-02-17 20:39:58,541 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 20:39:58,598 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 14550
+INFO 2026-02-17 20:39:58,641 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:40:05,163 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+INFO 2026-02-17 20:40:15,145 django.server "POST /api/token/ HTTP/1.1" 200 491
+INFO 2026-02-17 20:40:32,468 django.server "POST /api/tasks/ HTTP/1.1" 201 251
+WARNING 2026-02-17 20:40:55,466 django.request Unauthorized: /api/account/email/verify/request/
+WARNING 2026-02-17 20:40:55,468 django.server "POST /api/account/email/verify/request/ HTTP/1.1" 401 51
+INFO 2026-02-17 20:41:22,367 django.server "POST /api/account/password/forgot/ HTTP/1.1" 200 61
+INFO 2026-02-17 20:42:03,018 django.server "POST /api/account/password/forgot/ HTTP/1.1" 200 61
+INFO 2026-02-17 20:42:21,521 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 20:42:25,522 django.server "POST /api/account/password/forgot/ HTTP/1.1" 200 61
+WARNING 2026-02-17 20:43:06,122 django.request Unauthorized: /api/account/email/verify/request/
+WARNING 2026-02-17 20:43:06,123 django.server "GET /api/account/email/verify/request/ HTTP/1.1" 401 51
+WARNING 2026-02-17 20:43:18,228 django.request Unauthorized: /api/account/email/verify/request/
+WARNING 2026-02-17 20:43:18,230 django.server "POST /api/account/email/verify/request/ HTTP/1.1" 401 51
+WARNING 2026-02-17 20:43:30,833 django.request Unauthorized: /api/account/email/verify/request/
+WARNING 2026-02-17 20:43:30,835 django.server "POST /api/account/email/verify/request/ HTTP/1.1" 401 51
+WARNING 2026-02-17 20:45:37,658 django.request Unauthorized: /api/account/email/verify/request/
+WARNING 2026-02-17 20:45:37,660 django.server "POST /api/account/email/verify/request/ HTTP/1.1" 401 51
+WARNING 2026-02-17 20:46:14,515 django.request Unauthorized: /api/account/email/verify/request/
+WARNING 2026-02-17 20:46:14,517 django.server "POST /api/account/email/verify/request/ HTTP/1.1" 401 51
+WARNING 2026-02-17 20:46:19,207 django.request Unauthorized: /api/account/email/verify/request/
+WARNING 2026-02-17 20:46:19,208 django.server "GET /api/account/email/verify/request/ HTTP/1.1" 401 51
+INFO 2026-02-17 20:47:11,110 django.server "GET /admin/ HTTP/1.1" 200 11824
+INFO 2026-02-17 20:47:12,710 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15020
+INFO 2026-02-17 20:47:12,761 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:47:16,860 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9776
+INFO 2026-02-17 20:47:18,059 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 20:47:18,126 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 14550
+INFO 2026-02-17 20:47:18,169 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:47:27,856 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+INFO 2026-02-17 20:47:35,395 django.server "POST /api/token/ HTTP/1.1" 200 491
+INFO 2026-02-17 20:48:00,401 django.server "POST /api/tasks/ HTTP/1.1" 201 251
+INFO 2026-02-17 20:48:19,190 django.server "POST /api/account/email/verify/request/ HTTP/1.1" 200 38
+INFO 2026-02-17 20:53:36,402 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 20:54:26,480 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15020
+INFO 2026-02-17 20:54:26,521 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 20:54:26,648 django.server "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 3538
+INFO 2026-02-17 20:54:26,655 django.server "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2026-02-17 20:54:26,659 django.server "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2026-02-17 20:54:26,662 django.server "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2026-02-17 20:54:26,666 django.server "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2026-02-17 20:54:26,667 django.server "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2026-02-17 20:54:26,669 django.server "GET /static/admin/css/changelists.css HTTP/1.1" 200 7501
+INFO 2026-02-17 20:54:26,671 django.server "GET /static/admin/css/base.css HTTP/1.1" 200 23100
+INFO 2026-02-17 20:54:26,673 django.server "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2026-02-17 20:54:26,675 django.server "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2026-02-17 20:54:26,677 django.server "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2026-02-17 20:54:26,682 django.server "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2026-02-17 20:54:26,684 django.server "GET /static/admin/css/responsive.css HTTP/1.1" 200 16273
+INFO 2026-02-17 20:54:26,686 django.server "GET /static/admin/img/search.svg HTTP/1.1" 200 607
+INFO 2026-02-17 20:54:26,687 django.server "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 645
+INFO 2026-02-17 20:54:26,691 django.server "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2026-02-17 20:54:26,702 django.server "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 558
+INFO 2026-02-17 20:54:26,705 django.server "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+INFO 2026-02-17 20:54:26,714 django.server "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2026-02-17 20:58:33,821 django.utils.autoreload Watching for file changes with StatReloader
+WARNING 2026-02-17 20:59:50,947 django.request Not Found: /api/registration/
+WARNING 2026-02-17 20:59:50,950 django.server "POST /api/registration/ HTTP/1.1" 404 4839
+INFO 2026-02-17 21:00:11,882 django.server "GET /account/register/ HTTP/1.1" 200 1645
+WARNING 2026-02-17 21:00:11,984 django.request Not Found: /favicon.ico
+WARNING 2026-02-17 21:00:11,986 django.server "GET /favicon.ico HTTP/1.1" 404 3330
+INFO 2026-02-17 21:00:38,803 django.server "POST /account/register/ HTTP/1.1" 200 1828
+INFO 2026-02-17 21:00:54,602 django.server "POST /account/register/ HTTP/1.1" 302 0
+INFO 2026-02-17 21:00:54,608 django.server "GET / HTTP/1.1" 200 13
+INFO 2026-02-17 21:01:05,046 django.server "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-02-17 21:01:05,194 django.server "GET /admin/login/?next=/admin/ HTTP/1.1" 200 3812
+INFO 2026-02-17 21:01:05,354 django.server "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2026-02-17 21:01:05,365 django.server "GET /static/admin/img/icon-no-dark.svg HTTP/1.1" 200 645
+INFO 2026-02-17 21:01:05,366 django.server "GET /static/admin/img/icon-yes-dark.svg HTTP/1.1" 200 558
+WARNING 2026-02-17 21:01:09,343 django.request Unauthorized: /api/tasks/
+WARNING 2026-02-17 21:01:09,345 django.server "GET /api/tasks/ HTTP/1.1" 401 9865
+INFO 2026-02-17 21:01:09,391 django.server "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+INFO 2026-02-17 21:01:09,399 django.server "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+INFO 2026-02-17 21:01:09,406 django.server "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+INFO 2026-02-17 21:01:09,409 django.server "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+INFO 2026-02-17 21:01:09,417 django.server "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+INFO 2026-02-17 21:01:09,417 django.server "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+INFO 2026-02-17 21:01:09,419 django.server "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+INFO 2026-02-17 21:01:09,420 django.server "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+INFO 2026-02-17 21:01:09,420 django.server "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+INFO 2026-02-17 21:01:09,425 django.server "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+INFO 2026-02-17 21:01:09,428 django.server "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+INFO 2026-02-17 21:01:09,435 django.server "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+WARNING 2026-02-17 21:01:29,521 django.request Method Not Allowed: /api/token/
+WARNING 2026-02-17 21:01:29,524 django.server "GET /api/token/ HTTP/1.1" 405 12381
+INFO 2026-02-17 21:01:48,402 django.server "POST /api/token/ HTTP/1.1" 200 12833
+WARNING 2026-02-17 21:02:02,859 django.request Unauthorized: /api/tasks/
+WARNING 2026-02-17 21:02:02,860 django.server "GET /api/tasks/ HTTP/1.1" 401 9865
+WARNING 2026-02-17 21:04:09,723 django.request Bad Request: /api/account/register/
+WARNING 2026-02-17 21:04:09,725 django.server "POST /api/account/register/ HTTP/1.1" 400 58
+INFO 2026-02-17 21:04:19,773 django.server "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-02-17 21:04:19,816 django.server "GET /admin/login/?next=/admin/ HTTP/1.1" 200 3595
+INFO 2026-02-17 21:04:32,695 django.server "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2026-02-17 21:04:32,778 django.server "GET /admin/ HTTP/1.1" 200 11825
+INFO 2026-02-17 21:04:32,814 django.server "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2026-02-17 21:04:32,815 django.server "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 200 689
+INFO 2026-02-17 21:04:32,815 django.server "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 978
+INFO 2026-02-17 21:04:32,816 django.server "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 593
+INFO 2026-02-17 21:04:39,012 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15626
+INFO 2026-02-17 21:04:39,060 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 21:04:39,100 django.server "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 593
+INFO 2026-02-17 21:04:39,101 django.server "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 928
+INFO 2026-02-17 21:04:39,103 django.server "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1761
+INFO 2026-02-17 21:04:46,287 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9776
+INFO 2026-02-17 21:04:46,309 django.server "GET /static/admin/js/cancel.js HTTP/1.1" 200 884
+INFO 2026-02-17 21:04:47,747 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 21:04:47,807 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15157
+INFO 2026-02-17 21:04:47,847 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 21:04:54,828 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+INFO 2026-02-17 21:05:28,153 django.server "POST /api/token/ HTTP/1.1" 200 491
+INFO 2026-02-17 21:06:21,624 django.server "POST /api/token/refresh/ HTTP/1.1" 200 245
+INFO 2026-02-17 21:07:36,666 django.server "POST /api/account/email/verify/request/ HTTP/1.1" 200 38
+INFO 2026-02-17 21:11:00,768 django.utils.autoreload Watching for file changes with StatReloader
+WARNING 2026-02-17 21:11:06,198 django.request Not Found: /api/account/email/verify/c=onfirm/
+WARNING 2026-02-17 21:11:06,200 django.server "GET /api/account/email/verify/c=onfirm/?uid=3DMTM&token=3Dd45xco-5ffd679051da49bff9ee188d22b325e2 HTTP/1.1" 404 6263
+WARNING 2026-02-17 21:11:16,176 django.request Not Found: /api/account/email/verify/c=onfirm/
+WARNING 2026-02-17 21:11:16,177 django.server "GET /api/account/email/verify/c=onfirm/?uid=MTM&token=3Dd45xco-5ffd679051da49bff9ee188d22b325e2 HTTP/1.1" 404 6261
+WARNING 2026-02-17 21:11:39,171 django.request Not Found: /api/account/email/verify/c=onfirm/
+WARNING 2026-02-17 21:11:39,172 django.server "POST /api/account/email/verify/c=onfirm/?uid=MTM&token=3Dd45xco-5ffd679051da49bff9ee188d22b325e2 HTTP/1.1" 404 6262
+WARNING 2026-02-17 21:11:44,094 django.request Not Found: /api/account/email/verify/c=onfirm/
+WARNING 2026-02-17 21:11:44,095 django.server "GET /api/account/email/verify/c=onfirm/?uid=MTM&token=3Dd45xco-5ffd679051da49bff9ee188d22b325e2 HTTP/1.1" 404 6261
+WARNING 2026-02-17 21:12:04,592 django.request Bad Request: /api/account/email/verify/confirm/
+WARNING 2026-02-17 21:12:04,594 django.server "GET /api/account/email/verify/confirm/?uid=MTM&token=3Dd45xco-5ffd679051da49bff9ee188d22b325e2 HTTP/1.1" 400 38
+INFO 2026-02-17 21:12:27,825 django.server "GET /api/account/email/verify/confirm/?uid=MTM&token=d45xco-5ffd679051da49bff9ee188d22b325e2 HTTP/1.1" 200 42
+INFO 2026-02-17 21:14:47,197 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15628
+INFO 2026-02-17 21:14:47,233 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 21:14:55,752 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9545
+INFO 2026-02-17 21:14:57,340 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 21:14:57,395 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15157
+INFO 2026-02-17 21:14:57,433 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 21:15:05,914 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+INFO 2026-02-17 21:15:19,304 django.server "POST /api/token/ HTTP/1.1" 200 491
+INFO 2026-02-17 21:15:47,073 django.server "POST /api/token/refresh/ HTTP/1.1" 200 245
+INFO 2026-02-17 21:16:40,436 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+WARNING 2026-02-17 21:23:41,175 django.request Bad Request: /api/account/register/
+WARNING 2026-02-17 21:23:41,176 django.server "POST /api/account/register/ HTTP/1.1" 400 58
+INFO 2026-02-17 21:23:45,314 django.server "GET /admin/ HTTP/1.1" 200 11822
+INFO 2026-02-17 21:23:46,913 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15628
+INFO 2026-02-17 21:23:46,936 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 21:23:50,447 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 21:23:50,469 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15821
+INFO 2026-02-17 21:23:50,487 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 21:23:50,540 django.server "GET /static/admin/img/icon-alert-dark.svg HTTP/1.1" 200 684
+INFO 2026-02-17 21:23:56,126 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9776
+INFO 2026-02-17 21:23:57,594 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 21:23:57,614 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15157
+INFO 2026-02-17 21:23:57,632 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 21:24:01,976 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+INFO 2026-02-17 21:24:35,568 django.server "POST /api/token/ HTTP/1.1" 200 491
+INFO 2026-02-17 21:29:14,658 django.utils.autoreload Watching for file changes with StatReloader
+WARNING 2026-02-17 21:29:16,756 django.request Not Found: /api/register/
+WARNING 2026-02-17 21:29:16,756 django.server "POST /api/register/ HTTP/1.1" 404 4827
+INFO 2026-02-17 21:31:02,843 django.utils.autoreload Watching for file changes with StatReloader
+WARNING 2026-02-17 21:31:07,372 django.request Not Found: /api/register/
+WARNING 2026-02-17 21:31:07,373 django.server "POST /api/register/ HTTP/1.1" 404 4827
+INFO 2026-02-17 21:31:43,274 django.server "POST /api/token/ HTTP/1.1" 200 491
+WARNING 2026-02-17 21:32:36,222 django.request Not Found: /api/email/verify/request/
+WARNING 2026-02-17 21:32:36,223 django.server "POST /api/email/verify/request/ HTTP/1.1" 404 4863
+INFO 2026-02-17 21:39:09,626 django.utils.autoreload Watching for file changes with StatReloader
+WARNING 2026-02-17 21:41:01,037 django.request Not Found: /api/register/
+WARNING 2026-02-17 21:41:01,039 django.server "POST /api/register/ HTTP/1.1" 404 4827
+INFO 2026-02-17 21:41:27,928 django.server "GET /account/register/ HTTP/1.1" 200 1645
+INFO 2026-02-17 21:41:35,787 django.server "GET /admin/ HTTP/1.1" 200 11814
+INFO 2026-02-17 21:41:40,317 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15628
+INFO 2026-02-17 21:41:40,349 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 21:41:44,486 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9545
+INFO 2026-02-17 21:41:45,470 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 21:41:45,489 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15157
+INFO 2026-02-17 21:41:45,514 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 21:43:20,834 django.server "GET /admin/ HTTP/1.1" 200 11779
+INFO 2026-02-17 21:43:22,405 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15023
+INFO 2026-02-17 21:43:22,433 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2026-02-17 21:43:33,551 django.request Not Found: /api/register/
+WARNING 2026-02-17 21:43:33,552 django.server "POST /api/register/ HTTP/1.1" 404 4827
+WARNING 2026-02-17 21:44:24,825 django.request Not Found: /api/register/
+WARNING 2026-02-17 21:44:24,827 django.server "POST /api/register/ HTTP/1.1" 404 4827
+INFO 2026-02-17 21:45:22,434 django.server "GET /admin/ HTTP/1.1" 200 11779
+INFO 2026-02-17 21:46:02,943 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+WARNING 2026-02-17 21:46:37,165 django.request Not Found: /api/account/token/
+WARNING 2026-02-17 21:46:37,165 django.server "POST /api/account/token/ HTTP/1.1" 404 6152
+INFO 2026-02-17 21:47:39,875 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15628
+INFO 2026-02-17 21:47:39,898 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 21:47:43,907 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9545
+INFO 2026-02-17 21:47:44,725 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 21:47:44,740 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15157
+INFO 2026-02-17 21:47:44,762 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 21:50:41,954 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+INFO 2026-02-17 21:51:11,558 django.server "POST /api/token/ HTTP/1.1" 200 491
+WARNING 2026-02-17 21:51:43,622 django.request Unauthorized: /api/token/refresh/
+WARNING 2026-02-17 21:51:43,623 django.server "POST /api/token/refresh/ HTTP/1.1" 401 54
+WARNING 2026-02-17 21:54:26,870 django.request Bad Request: /api/account/register/
+WARNING 2026-02-17 21:54:26,871 django.server "POST /api/account/register/ HTTP/1.1" 400 58
+INFO 2026-02-17 21:54:37,323 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+INFO 2026-02-17 21:55:46,208 django.server "GET /admin/ HTTP/1.1" 200 11736
+INFO 2026-02-17 21:55:47,236 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 16235
+INFO 2026-02-17 21:55:47,263 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 21:55:57,367 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9684
+INFO 2026-02-17 21:55:58,398 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 21:55:58,415 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15158
+INFO 2026-02-17 21:55:58,434 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 21:56:50,385 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+WARNING 2026-02-17 21:57:23,005 django.request Not Found: /api/account/token/
+WARNING 2026-02-17 21:57:23,007 django.server "POST /api/account/token/ HTTP/1.1" 404 6152
+INFO 2026-02-17 21:59:13,286 django.server "GET /admin/ HTTP/1.1" 200 11728
+INFO 2026-02-17 21:59:14,333 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15628
+INFO 2026-02-17 21:59:14,362 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 21:59:18,349 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9545
+INFO 2026-02-17 21:59:19,302 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 21:59:19,324 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15157
+INFO 2026-02-17 21:59:19,344 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2026-02-17 21:59:25,004 django.request Too Many Requests: /api/account/register/
+WARNING 2026-02-17 21:59:25,005 django.server "POST /api/account/register/ HTTP/1.1" 429 71
+INFO 2026-02-17 22:00:01,569 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\myproject\settings.py changed, reloading.
+INFO 2026-02-17 22:00:02,075 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 22:00:26,972 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\myproject\settings.py changed, reloading.
+INFO 2026-02-17 22:00:27,386 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 22:00:29,741 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\myproject\settings.py changed, reloading.
+INFO 2026-02-17 22:00:30,154 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 22:00:34,543 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\myproject\settings.py changed, reloading.
+INFO 2026-02-17 22:00:34,954 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 22:00:44,192 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+INFO 2026-02-17 22:00:49,435 django.server "GET /admin/ HTTP/1.1" 200 11728
+INFO 2026-02-17 22:00:50,554 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15628
+INFO 2026-02-17 22:00:50,576 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:00:54,478 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9545
+INFO 2026-02-17 22:00:55,288 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 22:00:55,315 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15157
+INFO 2026-02-17 22:00:55,334 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:02:13,535 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+WARNING 2026-02-17 22:02:49,139 django.request Not Found: /api//token/
+WARNING 2026-02-17 22:02:49,139 django.server "POST /api//token/ HTTP/1.1" 404 4821
+INFO 2026-02-17 22:03:52,850 django.server "GET /admin/ HTTP/1.1" 200 11728
+INFO 2026-02-17 22:03:54,121 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15628
+INFO 2026-02-17 22:03:54,148 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:03:58,290 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9545
+INFO 2026-02-17 22:03:59,217 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 22:03:59,236 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15157
+INFO 2026-02-17 22:03:59,256 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:04:06,542 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+WARNING 2026-02-17 22:04:27,265 django.request Not Found: /api//token/
+WARNING 2026-02-17 22:04:27,266 django.server "POST /api//token/ HTTP/1.1" 404 4821
+INFO 2026-02-17 22:04:52,432 django.server "POST /api/token/ HTTP/1.1" 200 491
+INFO 2026-02-17 22:06:21,251 django.server "POST /api/account/email/verify/request/ HTTP/1.1" 200 38
+INFO 2026-02-17 22:09:50,010 django.server "GET /admin/ HTTP/1.1" 200 11728
+INFO 2026-02-17 22:09:51,459 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15628
+INFO 2026-02-17 22:09:51,484 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:09:55,400 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9545
+INFO 2026-02-17 22:09:56,391 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 22:09:56,412 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15157
+INFO 2026-02-17 22:09:56,430 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:11:08,213 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+INFO 2026-02-17 22:11:37,068 django.server "POST /api/token/ HTTP/1.1" 200 491
+WARNING 2026-02-17 22:12:31,847 django.request Bad Request: /api/token/refresh/
+WARNING 2026-02-17 22:12:31,848 django.server "POST /api/token/refresh/ HTTP/1.1" 400 39
+INFO 2026-02-17 22:12:43,110 django.server "POST /api/token/refresh/ HTTP/1.1" 200 245
+INFO 2026-02-17 22:13:32,156 django.server "GET /admin/ HTTP/1.1" 200 11728
+INFO 2026-02-17 22:13:33,523 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15628
+INFO 2026-02-17 22:13:33,547 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:13:38,208 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 9545
+INFO 2026-02-17 22:13:39,160 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 22:13:39,181 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15157
+INFO 2026-02-17 22:13:39,206 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:15:06,338 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+INFO 2026-02-17 22:15:15,202 django.server "POST /api/token/ HTTP/1.1" 200 491
+INFO 2026-02-17 22:16:31,766 django.server "POST /api/account/email/verify/request/ HTTP/1.1" 200 38
+WARNING 2026-02-17 22:17:40,511 django.request Not Found: /api/task/
+WARNING 2026-02-17 22:17:40,512 django.server "POST /api/task/ HTTP/1.1" 404 4815
+INFO 2026-02-17 22:18:06,120 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:18:13,248 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:18:14,607 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:18:15,810 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:18:16,673 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:18:17,659 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:18:18,698 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:18:19,577 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:18:20,550 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:18:24,639 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+ERROR 2026-02-17 22:18:50,751 django.request Internal Server Error: /api/tasks/1
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\feb17\env\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\Desktop\feb17\env\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+  File "C:\Users\Admin\Desktop\feb17\env\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Admin\Desktop\feb17\env\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+    ...<9 lines>...
+    )
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/api/tasks/1/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-02-17 22:18:50,754 django.server "POST /api/tasks/1 HTTP/1.1" 500 75422
+WARNING 2026-02-17 22:18:56,169 django.request Too Many Requests: /api/tasks/1/
+WARNING 2026-02-17 22:18:56,170 django.server "POST /api/tasks/1/ HTTP/1.1" 429 69
+INFO 2026-02-17 22:23:18,960 django.server "GET /admin/ HTTP/1.1" 200 11728
+INFO 2026-02-17 22:23:20,301 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15628
+INFO 2026-02-17 22:23:20,324 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:23:24,492 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 11089
+INFO 2026-02-17 22:23:26,610 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 22:23:26,626 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15157
+INFO 2026-02-17 22:23:26,647 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:24:56,096 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+INFO 2026-02-17 22:25:12,490 django.server "POST /api/token/ HTTP/1.1" 200 491
+WARNING 2026-02-17 22:25:42,347 django.request Unauthorized: /api/tasks/
+WARNING 2026-02-17 22:25:42,349 django.server "POST /api/tasks/ HTTP/1.1" 401 51
+INFO 2026-02-17 22:26:36,856 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:27:19,914 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\myproject\settings.py changed, reloading.
+INFO 2026-02-17 22:27:20,508 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 22:27:21,873 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\myproject\settings.py changed, reloading.
+INFO 2026-02-17 22:27:22,332 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 22:27:24,743 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\myproject\settings.py changed, reloading.
+INFO 2026-02-17 22:27:25,378 django.utils.autoreload Watching for file changes with StatReloader
+INFO 2026-02-17 22:27:26,782 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:27:28,037 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:27:29,204 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:27:30,472 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+WARNING 2026-02-17 22:27:31,504 django.request Too Many Requests: /api/tasks/
+WARNING 2026-02-17 22:27:31,504 django.server "POST /api/tasks/ HTTP/1.1" 429 69
+WARNING 2026-02-17 22:27:32,446 django.request Too Many Requests: /api/tasks/
+WARNING 2026-02-17 22:27:32,447 django.server "POST /api/tasks/ HTTP/1.1" 429 69
+WARNING 2026-02-17 22:27:49,323 django.request Too Many Requests: /api/tasks/
+WARNING 2026-02-17 22:27:49,324 django.server "POST /api/tasks/ HTTP/1.1" 429 69
+WARNING 2026-02-17 22:27:54,074 django.request Too Many Requests: /api/tasks/
+WARNING 2026-02-17 22:27:54,075 django.server "POST /api/tasks/ HTTP/1.1" 429 69
+WARNING 2026-02-17 22:27:55,272 django.request Too Many Requests: /api/tasks/
+WARNING 2026-02-17 22:27:55,273 django.server "POST /api/tasks/ HTTP/1.1" 429 69
+INFO 2026-02-17 22:28:03,567 django.server "GET /admin/ HTTP/1.1" 200 11728
+INFO 2026-02-17 22:28:07,789 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15628
+INFO 2026-02-17 22:28:07,823 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:28:09,814 django.server "GET /admin/users/customuser/6/change/ HTTP/1.1" 200 27209
+INFO 2026-02-17 22:28:09,855 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:28:09,983 django.server "GET /static/admin/js/SelectBox.js HTTP/1.1" 200 4530
+INFO 2026-02-17 22:28:09,983 django.server "GET /static/admin/js/calendar.js HTTP/1.1" 200 9159
+INFO 2026-02-17 22:28:09,987 django.server "GET /static/admin/css/forms.css HTTP/1.1" 200 8817
+INFO 2026-02-17 22:28:09,991 django.server "GET /static/admin/js/SelectFilter2.js HTTP/1.1" 200 16428
+INFO 2026-02-17 22:28:09,999 django.server "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19698
+INFO 2026-02-17 22:28:10,004 django.server "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2026-02-17 22:28:10,048 django.server "GET /static/admin/css/widgets.css HTTP/1.1" 200 11811
+INFO 2026-02-17 22:28:10,053 django.server "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2026-02-17 22:28:10,118 django.server "GET /static/admin/img/selector-icons.svg HTTP/1.1" 200 2387
+INFO 2026-02-17 22:28:10,118 django.server "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1112
+INFO 2026-02-17 22:28:10,118 django.server "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 805
+INFO 2026-02-17 22:28:11,734 django.server "GET /admin/ HTTP/1.1" 200 11728
+INFO 2026-02-17 22:28:13,101 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15628
+INFO 2026-02-17 22:28:13,134 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:28:14,171 django.server "GET /admin/users/customuser/25/change/ HTTP/1.1" 200 27204
+INFO 2026-02-17 22:28:14,206 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:28:16,292 django.server "GET /admin/ HTTP/1.1" 200 11728
+INFO 2026-02-17 22:28:19,253 django.server "GET /admin/todo/task/ HTTP/1.1" 200 17241
+INFO 2026-02-17 22:28:19,287 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:29:04,668 django.server "GET /admin/ HTTP/1.1" 200 11728
+INFO 2026-02-17 22:29:06,746 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15628
+INFO 2026-02-17 22:29:06,768 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:29:10,483 django.server "POST /admin/users/customuser/ HTTP/1.1" 200 10361
+INFO 2026-02-17 22:29:12,705 django.server "POST /admin/users/customuser/ HTTP/1.1" 302 0
+INFO 2026-02-17 22:29:12,719 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15157
+INFO 2026-02-17 22:29:12,744 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:30:16,508 django.server "POST /api/account/register/ HTTP/1.1" 201 541
+INFO 2026-02-17 22:30:32,497 django.server "POST /api/token/ HTTP/1.1" 200 491
+INFO 2026-02-17 22:30:55,691 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:31:08,000 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:31:09,736 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+INFO 2026-02-17 22:31:11,446 django.server "POST /api/tasks/ HTTP/1.1" 201 274
+WARNING 2026-02-17 22:31:12,966 django.request Too Many Requests: /api/tasks/
+WARNING 2026-02-17 22:31:12,968 django.server "POST /api/tasks/ HTTP/1.1" 429 69
+INFO 2026-02-17 22:31:18,179 django.server "GET /admin/ HTTP/1.1" 200 11728
+INFO 2026-02-17 22:31:20,748 django.server "GET /admin/users/customuser/ HTTP/1.1" 200 15628
+INFO 2026-02-17 22:31:20,797 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:31:26,340 django.server "GET /admin/ HTTP/1.1" 200 11728
+INFO 2026-02-17 22:31:27,755 django.server "GET /admin/todo/task/ HTTP/1.1" 200 16561
+INFO 2026-02-17 22:31:27,796 django.server "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-17 22:31:38,343 django.utils.autoreload C:\Users\Admin\Desktop\feb17\myproject\myproject\settings.py changed, reloading.
